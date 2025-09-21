@@ -1,0 +1,44 @@
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.vscode-test
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Database
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# PM2 logs
+.pm2/
+
+# Docker
+Dockerfile.prod
+docker-compose.prod.yml
+
+# Misc
+*.tgz
+*.tar.gz
+.cache/
